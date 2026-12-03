@@ -840,10 +840,10 @@ scrape_configs:
 ## 📚 Documentation References
 
 ### Related Documentation
-- [Kubernetes Deployment Guide](../k8s/README.md)
-- [Security Architecture](security-architecture/README.md)
-- [Monitoring Guide](monitoring/README.md)
-- [API Documentation](API-Documentation.md)
+- [Kubernetes & IaC Templates](../../fintechbankx-platform-delivery-iac-cicd-templates/MIGRATION_GRANULARITY.md)
+- [Security Architecture](../../fintechbankx-platform-mesh-security-service-mesh/README.md)
+- [Monitoring Guide](../../fintechbankx-platform-observability-sre-operations/README.md)
+- [Kafka Architecture Docs](README.md)
 
 ### External Resources
 - [Docker Best Practices](https://docs.docker.com/develop/dev-best-practices/)
